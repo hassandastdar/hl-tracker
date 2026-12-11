@@ -1,5 +1,5 @@
 __pycache__/
 *.pyc
 state.json.tmp
-history.json
 result.txt
+selection.json.tmp
